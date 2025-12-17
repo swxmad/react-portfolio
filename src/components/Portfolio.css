@@ -1,17 +1,26 @@
-@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
-
-.nav {
-    display: flex;
-    flex-direction: column;
-    width: 1110px;
+.Portfolio {
+    color: #f0f0f0;
+    padding: 20px;
     margin: 0 auto;
-    row-gap: 20px;
-    padding: 33px;
+    width: 100%;
 }
 
-p {
-    color: white;
+.port p {
+    margin-bottom: 20px;
+    font-size: 20px;
+    width: 300px;
+    color: #e0e0e0;
     font-family: 'Rubik';
-    font-size: 16px;
-    list-style-type: none;
+}
+
+.port {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 1180px;
+    margin: 0 auto;
+}
+
+.port p:hover {
+    transform: scale(1.03);
 }

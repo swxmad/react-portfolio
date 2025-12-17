@@ -1,0 +1,30 @@
+.About {
+    color: #f0f0f0;
+    padding: 20px;
+    margin: 0 auto;
+    width: 1180px;
+}
+
+.ab p {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #e0e0e0;
+    font-family: 'Rubik';
+}
+
+.ab button {
+    background-color: #d1477a;
+    color: #0a0a0a;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Rubi';
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .ab button:hover {
+    background-color: #b03666;
+  }
