@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    width: 1110px;
+    margin: 0 auto;
+    row-gap: 20px;
+    padding: 33px;
+}
+
+p {
+    color: white;
+    font-family: 'Rubik';
+    font-size: 16px;
+    list-style-type: none;
+}

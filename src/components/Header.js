@@ -3,7 +3,7 @@ import './Header.css'
 function Header() {
     return (
         <div className="Header">
-            <p>Голосняк Юлия</p>
+            <h1>Голосняк Юлия</h1>
             <div className={styles.nav}>
                 <li>Каталог</li>
                 <li>Скидки</li>
